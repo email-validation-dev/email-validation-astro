@@ -1,0 +1,49 @@
+{
+  "name": "@email-validation/astro",
+  "version": "1.1.0",
+  "description": "Check the email address of a form post on an Astro server (endpoint, middleware, action) with the email-validation.org API before your code runs.",
+  "keywords": [
+    "astro",
+    "astro-middleware",
+    "withastro",
+    "email",
+    "email-validation",
+    "email-verification",
+    "signup"
+  ],
+  "homepage": "https://email-validation.org/",
+  "author": "Email Validation LLC <support@email-validation.org>",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "peerDependencies": {
+    "astro": "^7.4.14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/email-validation-dev/email-validation-astro.git"
+  },
+  "bugs": {
+    "email": "support@email-validation.org"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
