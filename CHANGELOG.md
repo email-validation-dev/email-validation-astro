@@ -2,6 +2,20 @@
 
 All notable changes to `@email-validation/astro`. Semantic Versioning.
 
+## [1.2.1] - 2026-12-30
+
+- Clearer documentation of `onResult`. Please do not log `didYouMean` or `message`.
+
+## [1.2.0] - 2026-12-29
+
+### Added
+
+- `stopOnRemove`: also refuses every address whose result has the action `remove`, whatever its status and whatever
+  `stopOn` says. A known spam trap or complainer is `valid` with the action `remove`; the person gets the code
+  `email_refused` and a neutral sentence. An `unknown` result is never refused by it. It is off unless you set it, so
+  an update alone refuses nobody else. To turn it on: `emailValidationMiddleware({ paths, stopOnRemove: true })`;
+  `withEmailValidation` and `createEmailCheck` take it too. An outcome now also has `action`.
+
 ## [1.1.0] - 2026-12-26
 
 ### Security
