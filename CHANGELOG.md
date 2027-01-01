@@ -2,6 +2,11 @@
 
 All notable changes to `@email-validation/astro`. Semantic Versioning.
 
+## [1.2.2] - 2027-01-01
+
+- The instructions in the download now install the package from npm. No change in the code. Please update to
+  1.2.2.
+
 ## [1.2.1] - 2026-12-30
 
 - Clearer documentation of `onResult`. Please do not log `didYouMean` or `message`.

@@ -1,6 +1,6 @@
 {
   "name": "@email-validation/astro",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Check the email address of a form post on an Astro server (endpoint, middleware, action) with the email-validation.org API before your code runs.",
   "keywords": [
     "astro",
